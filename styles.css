@@ -1,0 +1,488 @@
+/* Reseteo y estilos globales */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0.6rem 0; /* Reducimos el grosor vertical */
+  position: fixed;
+  top: 0;            /* Asegura que quede pegado al borde superior */
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  color: #ff4d4d;
+}
+
+.navlinks {
+  display: flex;
+  list-style: none;
+}
+
+.navlinks li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.navlinks li a:hover {
+  color: #ff4d4d;
+}
+
+/* Sección Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("img/portada.png") center / cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #ff4d4d;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #cc0000;
+}
+
+/* Sección Menú */
+.menu-section {
+  padding: 5rem 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.menu-section h2 {
+  margin-bottom: 3rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.menu-item h3 {
+  margin: 1rem 0;
+}
+
+.precio {
+  display: block;
+  color: #ff4d4d;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* Sección Reservas */
+.reservas-section {
+  padding: 5rem 2rem;
+  background-color: white;
+  text-align: center;
+}
+
+.reserva-form {
+  max-width: 600px;
+  margin: 2rem auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.reserva-form input,
+.reserva-form select {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Sección Contacto */
+.contacto-section {
+  padding: 5rem 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.contacto-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.contacto-info i {
+  font-size: 2rem;
+  color: #ff4d4d;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 0.8rem 1rem;
+  font-size: 0.9rem;
+  margin-top: auto; /* Lo empuja hasta el fondo de la página */
+  position: relative; /* Evita que flote sobre las tarjetas */
+}
+
+/* Diseño Responsive (Móviles hasta 430px) */
+@media (max-width: 430px) {
+  header {
+    position: static;
+  }
+
+  header nav {
+    flex-direction: column;
+  }
+
+  .navlinks {
+    flex-direction: column;
+    margin: 1rem 0;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+/* Estilos para los enlaces de contacto interactivos */
+.contacto-card {
+  text-decoration: none;
+  color: #1a1a1a;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 280px;
+}
+
+.contacto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contacto-card small {
+  display: block;
+  margin-top: 0.5rem;
+  color: #666;
+}
+
+/* Ajuste para páginas de categorías (evita que el header tape el título) */
+.categoria-page {
+  padding-top: 65px; /* Empuja el banner hacia abajo justo debajo del menú */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+/* =========================================================
+   ESTILOS TEMÁTICOS POR CATEGORÍA (Sushi Sakura CDMX)
+   ========================================================= */
+
+/* 1. Nigiris (Tema Salmón y Arroz - Si decides aplicarlo a nigiris.html) */
+body.tema-nigiris { background-color: #fff5f2; }
+.tema-nigiris header, .tema-nigiris footer { background-color: #2b1d1a; }
+.tema-nigiris h2, .tema-nigiris .precio { color: #e85d3f; }
+.tema-nigiris .btn { background-color: #e85d3f; }
+.tema-nigiris .menu-item { border-top: 5px solid #e85d3f; }
+
+/* 2. Makis y Rollos (Tema Alga Nori y Bambú) */
+body.tema-makis { background-color: #f1f6f1; }
+.tema-makis header, .tema-makis footer { background-color: #142b1d; }
+.tema-makis h2, .tema-makis .precio { color: #2e7d32; }
+.tema-makis .btn { background-color: #2e7d32; }
+.tema-makis .menu-item { border-top: 5px solid #2e7d32; }
+
+/* 3. Sashimi (Tema Océano Profundo y Atún Rojo) */
+body.tema-sashimi { background-color: #eef4f8; }
+.tema-sashimi header, .tema-sashimi footer { background-color: #0d2137; }
+.tema-sashimi h2, .tema-sashimi .precio { color: #1565c0; }
+.tema-sashimi .btn { background-color: #1565c0; }
+.tema-sashimi .menu-item { border-top: 5px solid #1565c0; }
+
+/* 4. Ramen y Sopas (Tema Caldo Miso y Carbón Nocturno) */
+body.tema-ramen { background-color: #fdf6e7; }
+.tema-ramen header, .tema-ramen footer { background-color: #1c1917; }
+.tema-ramen h2, .tema-ramen .precio { color: #d97706; }
+.tema-ramen .btn { background-color: #d97706; }
+.tema-ramen .menu-item { border-top: 5px solid #d97706; }
+
+/* 5. Entradas Calientes (Tema Fuego Tempura y Teriyaki) */
+body.tema-entradas { background-color: #fef2f2; }
+.tema-entradas header, .tema-entradas footer { background-color: #3b0d0c; }
+.tema-entradas h2, .tema-entradas .precio { color: #b91c1c; }
+.tema-entradas .btn { background-color: #b91c1c; }
+.tema-entradas .menu-item { border-top: 5px solid #b91c1c; }
+
+/* 6. Bebidas y Postres (Tema Té Matcha y Flor de Cerezo) */
+body.tema-bebidas { background-color: #fdf2f8; }
+.tema-bebidas header, .tema-bebidas footer { background-color: #3b1829; }
+.tema-bebidas h2, .tema-bebidas .precio { color: #be185d; }
+.tema-bebidas .btn { background-color: #be185d; }
+.tema-bebidas .menu-item { border-top: 5px solid #be185d; }
+
+/* Ajuste general para que las secciones hereden el fondo del tema */
+body[class^="tema-"] .menu-section {
+  background-color: transparent;
+}
+/* Estilos nuevos para textarea y enlaces móviles */
+.reserva-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+.icono-celular {
+  text-decoration: none;
+  color: #1a1a1a;
+  display: block;
+  transition: transform 0.2s;
+}
+
+.icono-celular:hover {
+  transform: scale(1.1);
+}
+
+.redes-sociales {
+  margin: 0.8rem 0;
+}
+
+.redes-sociales a {
+  color: #ff4d4d;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+/* Ajuste móvil: mantener menú siempre visible */
+@media (max-width: 430px) {
+  header {
+    position: sticky;
+    top: 0;
+  }
+  .navlinks {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  .navlinks li a {
+    padding: 0.3rem 0.5rem;
+    font-size: 0.9rem;
+  }
+}
+/* =========================================================
+   ESTILOS LUSTROSOS PARA CADA CATEGORÍA
+   ========================================================= */
+
+.categoria-page {
+  padding-top: 90px; /* Espacio para que el menú fijo no tape el título */
+  min-height: 100vh;
+}
+
+.banner-categoria {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  color: white;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 2rem;
+}
+
+.banner-categoria h2 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Botón lustroso para regresar al inicio */
+.btn-regresar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.8rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #2b2b2b, #000000);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: 2rem auto;
+}
+
+.btn-regresar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Tarjetas lustrosas con efecto de elevación y detalle de ingredientes */
+.platillo-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 5px solid var(--color-tema, #ff4d4d);
+}
+
+.platillo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.16);
+}
+
+.platillo-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.platillo-info {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.platillo-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.platillo-info p {
+  font-size: 0.92rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.platillo-info .precio {
+  font-size: 1.3rem;
+  color: var(--color-tema, #ff4d4d);
+  border-top: 1px solid #eee;
+  padding-top: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+/* --- TEMA 1: MAKIS (Rojo Carmesí y Oro) --- */
+.tema-makis {
+  --color-tema: #d90429;
+  background-color: #fff5f6;
+}
+.tema-makis .banner-categoria {
+  background: linear-gradient(135deg, #8d0801, #d90429);
+}
+
+/* --- TEMA 2: RAMEN (Ámbar Caldo y Carbón) --- */
+.tema-ramen {
+  --color-tema: #e85d04;
+  background-color: #fff8f0;
+}
+.tema-ramen .banner-categoria {
+  background: linear-gradient(135deg, #9d0208, #f48c06);
+}
+
+/* --- TEMA 3: SASHIMI (Azul Océano Profundo) --- */
+.tema-sashimi {
+  --color-tema: #0077b6;
+  background-color: #f0f8ff;
+}
+.tema-sashimi .banner-categoria {
+  background: linear-gradient(135deg, #03045e, #0096c7);
+}
+
+/* --- TEMA 4: NIGIRIS (Salmón Coral y Marfil) --- */
+.tema-nigris {
+  --color-tema: #e05a47;
+  background-color: #fdf6f4;
+}
+.tema-nigris .banner-categoria {
+  background: linear-gradient(135deg, #9e2a2b, #e07a5f);
+}
+
+/* --- TEMA 5: ENTRADAS (Verde Bambú / Matcha) --- */
+.tema-entradas {
+  --color-tema: #2d6a4f;
+  background-color: #f2f9f5;
+}
+.tema-entradas .banner-categoria {
+  background: linear-gradient(135deg, #1b4332, #40916c);
+}
+
+/* --- TEMA 6: BEBIDAS (Púrpura Sakura y Magenta) --- */
+.tema-bebidas {
+  --color-tema: #7209b7;
+  background-color: #f9f2ff;
+}
+.tema-bebidas .banner-categoria {
+  background: linear-gradient(135deg, #3a0ca3, #b5179e);
+}
+
+

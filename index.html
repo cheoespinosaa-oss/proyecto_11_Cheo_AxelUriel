@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 1. Nombre completo, grupo e icono en la barra de título -->
+  <title>Sushi Cheo | Axel Uriel Cheo Espinosa - 5.F</title>
+  <link rel="icon" type="image/png" href="img/icono.ico">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- 2. Menú de navegación siempre visible -->
+  <header>
+    <nav>
+      <div class="logo">
+        <h1><i class="fas fa-utensils"></i>Cheo Sushi</h1>
+      </div>
+      <ul class="navlinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#contacto-form">Contacto</a></li>
+        <li><a href="#info-celular">Ubicación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Bienvenidos a Sushi Cheo</h2>
+      <p>Auténtica gastronomía japonesa</p>
+      <a href="#categorias" class="btn">Explorar Categorías</a>
+    </div>
+  </section>
+
+  <!-- 4. Sección de 6 Categorías (cada una abre otra página con 5 platillos = 30 platillos) -->
+  <section id="categorias" class="menu-section">
+    <h2>Categorías del Menú</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="img/portadasushi.png" alt="Sushi y Rollos">
+        <h3>1. Sushi y Rollos</h3>
+        <p>Variedad de makis y uramakis tradicionales.</p>
+        <a href="makis.html" class="btn">Ver 5 platillos</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/portadaramen.png" alt="Ramen">
+        <h3>2. Ramen</h3>
+        <p>Caldos tradicionales preparados a fuego lento.</p>
+        <a href="ramen.html" class="btn">Ver 5 platillos</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/portadasashiminigiri.png" alt="Sashimi y Nigiri">
+        <h3>3. Sashimi y Nigiri</h3>
+        <p>Cortes frescos de pescado de la más alta calidad.</p>
+        <a href="sashimi.html" class="btn">Ver 5 platillos</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/portadaentradas.png" alt="Entradas">
+        <h3>4. Entradas</h3>
+        <p>Gyozas, edamames y aperitivos calientes.</p>
+        <a href="entradas.html" class="btn">Ver 5 platillos</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/portadabebida.png" alt="Bebidas">
+        <h3>5. Bebidas</h3>
+        <p>Té matcha, ramune y bebidas refrescantes.</p>
+        <a href="bebidas.html" class="btn">Ver 5 platillos</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/portadapostre.png" alt="Postres">
+        <h3>6. Postres</h3>
+        <p>Mochis, dorayakis y dulces típicos japoneses.</p>
+        <a href="nigris.html" class="btn">Ver 5 platillos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Formulario de contacto con Formspree -->
+  <section id="contacto-form" class="reservas-section">
+    <h2>CONTÁCTANOS</h2>
+    <!-- Reemplaza TU_CODIGO_FORMSPREE con el enlace que te da formspree.io -->
+    <form action="https://formspree.io/f/xrpkzpvq" method="POST" class="reserva-form">
+      <input type="text" name="nombre" placeholder="Nombre completo" required>
+      <input type="email" name="email" placeholder="Correo electrónico" required>
+      <input type="tel" name="telefono" placeholder="Teléfono" required>
+      <input type="date" name="fecha"  required>
+       <input type="time" name="hora"  required>
+       <select name="personas" required>
+        <option value="1 persona">1 persona</option>
+        <option value="1 persona" selected>2 persona</option>
+        <option value="1 persona">3 persona</option>
+        <option value="1 persona">4 persona</option>
+        <option value="1 persona">5 persona</option>
+        <option value="1 persona">6 o mas personas</option>
+       </select>
+      <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje o comentario" required></textarea>
+      <button type="submit" class="btn">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <!-- 7. 3 Iconos en la parte de abajo para tareas del celular -->
+  <section id="info-celular" class="contacto-section">
+    <h2>Atención Directa (CDMX)</h2>
+    <div class="contacto-info">
+      <!-- 1. PIN en Google Maps CDMX -->
+      <div>
+        <a href="https://www.google.com/maps/place/Moshi+Moshi+Parque+Toreo/@19.4127683,-99.3003317,12z/data=!3m1!5s0x85d202473ee6cf0d:0xc4a6415aa7d830cc!4m10!1m2!2m1!1smoshi+moshi+restaurante+ciudad+de+mexico!3m6!1s0x85d20246d8813209:0x7c1b00b57606d0d5!8m2!3d19.4543755!4d-99.219422!15sCihtb3NoaSBtb3NoaSByZXN0YXVyYW50ZSBjaXVkYWQgZGUgbWV4aWNvWioiKG1vc2hpIG1vc2hpIHJlc3RhdXJhbnRlIGNpdWRhZCBkZSBtZXhpY2-SARBzdXNoaV9yZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4V1dGRlZTa0pTYlhoTFUza3hkMVpJY0ZsWmF6Vk5XREZDYkZSc1JSQULgAQD6AQQIABA3!16s%2Fg%2F11bw2fh96g?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="icono-celular">
+          <i class="fas fa-map-marker-alt"></i>
+          <p>Cómo llegar (CDMX)</p>
+        </a>
+      </div>
+
+      <!-- 2. Icono de llamada -->
+ <!-- Cambia los 10 dígitos después de +52 por el número que elijas -->
+<div>
+  <a href="tel:+522442322846" class="icono-celular">
+    <i class="fas fa-phone"></i>
+    <p>+52 244 232 28 46</p>
+    <small>Toca para llamar</small>
+  </a>
+</div>
+
+
+      <!-- 3. Icono de correo electrónico -->
+    <div>
+      <a href="mailto:hola@moshimoshi.mx" class="icono-celular">
+        <i class="fas fa-envelope"></i>
+        <p>hola@moshimoshi.mx</p>
+        <small>Toca para enviar correo</small>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- 6. Footer con redes sociales de sucursal en otro estado -->
+  <footer>
+    <p>Visita nuestra sucursal hermano en <strong>Nuevo Leon y monterrey</strong>:</p>
+    <div class="redes-sociales">
+      <a href="https://facebook.com/moshimoshi.mx" target="_blank"><i class="fab fa-facebook"></i> Facebook </a> | 
+      <a href="https://instagram.com/moshimoshimx?hvrq=NHViOG5ueXhndTMw" target="_blank"><i class="fab fa-instagram"></i> Instagram </a>
+    </div>
+    <p>&copy; Sushi Cheo - Desarrollado por Axel Uriel Cheo Espinosa 5.F.</p>
+  </footer>
+
+</body>
+</html>
+
+
